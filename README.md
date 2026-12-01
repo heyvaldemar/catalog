@@ -8,7 +8,7 @@ This file is generated. Nothing in it is a claim of its own: the badge is each w
 
 <!-- fleet-catalog:start -->
 
-*109 repositories. The badge says whether each one boots in its own CI; whether its pins are current is a separate daily check that the fleet acts on, so a pin one version behind does not turn a working template red. The release is the tag GitHub has. Rebuilt by [fleet-ops](https://github.com/heyvaldemar/fleet-ops) once a day and rewritten when a row changes; this table last changed 2026-12-01 18:13 UTC.*
+*110 repositories. The badge says whether each one boots in its own CI; whether its pins are current is a separate daily check that the fleet acts on, so a pin one version behind does not turn a working template red. The release is the tag GitHub has. Rebuilt by [fleet-ops](https://github.com/heyvaldemar/fleet-ops) once a day and rewritten when a row changes; this table last changed 2026-12-01 23:19 UTC.*
 
 ## Self-hosted applications behind Traefik with Let's Encrypt (51)
 
@@ -88,7 +88,7 @@ This file is generated. Nothing in it is a claim of its own: the badge is each w
 | [Terraria](https://github.com/heyvaldemar/terraria-server-docker-compose) | [v1.3.0](https://github.com/heyvaldemar/terraria-server-docker-compose/releases/tag/v1.3.0) · 2026-11-14 | [![CI](https://github.com/heyvaldemar/terraria-server-docker-compose/actions/workflows/deployment-verification.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/terraria-server-docker-compose/actions/workflows/deployment-verification.yml) |
 | [Vein](https://github.com/heyvaldemar/vein-server-docker-compose) | [v1.2.1](https://github.com/heyvaldemar/vein-server-docker-compose/releases/tag/v1.2.1) · 2026-11-22 | [![CI](https://github.com/heyvaldemar/vein-server-docker-compose/actions/workflows/deployment-verification.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/vein-server-docker-compose/actions/workflows/deployment-verification.yml) |
 
-## Other stacks (10)
+## Other stacks (11)
 
 | Repository | Latest release | CI |
 | :--- | :--- | :--- |
@@ -97,6 +97,7 @@ This file is generated. Nothing in it is a claim of its own: the badge is each w
 | [Gaseous Server](https://github.com/heyvaldemar/gaseous-server-using-docker-compose) | [v1.3.19](https://github.com/heyvaldemar/gaseous-server-using-docker-compose/releases/tag/v1.3.19) · 2026-11-29 | [![CI](https://github.com/heyvaldemar/gaseous-server-using-docker-compose/actions/workflows/deployment-verification.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/gaseous-server-using-docker-compose/actions/workflows/deployment-verification.yml) |
 | [Jmx Exporter](https://github.com/heyvaldemar/jmx-exporter-docker) | [v1.0.3](https://github.com/heyvaldemar/jmx-exporter-docker/releases/tag/v1.0.3) · 2026-11-15 | [![CI](https://github.com/heyvaldemar/jmx-exporter-docker/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/jmx-exporter-docker/actions/workflows/publish.yml) |
 | [Kubectl](https://github.com/heyvaldemar/kubectl-docker) | [v1.0.5](https://github.com/heyvaldemar/kubectl-docker/releases/tag/v1.0.5) · 2026-11-15 | [![CI](https://github.com/heyvaldemar/kubectl-docker/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/kubectl-docker/actions/workflows/publish.yml) |
+| [Llama](https://github.com/heyvaldemar/llama-server-docker) | — | [![CI](https://github.com/heyvaldemar/llama-server-docker/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/llama-server-docker/actions/workflows/publish.yml) |
 | [Mattermost data retention](https://github.com/heyvaldemar/mattermost-data-retention-docker-compose) | [v1.2.0](https://github.com/heyvaldemar/mattermost-data-retention-docker-compose/releases/tag/v1.2.0) · 2026-11-14 | [![CI](https://github.com/heyvaldemar/mattermost-data-retention-docker-compose/actions/workflows/retention-verification.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/mattermost-data-retention-docker-compose/actions/workflows/retention-verification.yml) |
 | [Minio Client](https://github.com/heyvaldemar/minio-client-docker) | [v1.0.3](https://github.com/heyvaldemar/minio-client-docker/releases/tag/v1.0.3) · 2026-11-16 | [![CI](https://github.com/heyvaldemar/minio-client-docker/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/minio-client-docker/actions/workflows/publish.yml) |
 | [Os Shell](https://github.com/heyvaldemar/os-shell-docker) | [v1.0.5](https://github.com/heyvaldemar/os-shell-docker/releases/tag/v1.0.5) · 2026-11-15 | [![CI](https://github.com/heyvaldemar/os-shell-docker/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/heyvaldemar/os-shell-docker/actions/workflows/publish.yml) |
