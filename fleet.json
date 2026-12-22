@@ -3363,7 +3363,7 @@
     "url": "https://github.com/kyverno/kyverno/pull/18049"
    },
    "replies": 3,
-   "role": "issue with a reproduction",
+   "role": "issue with a reproduction, its fix confirmed on v1.20.0",
    "state": "closed: completed",
    "title": "[Bug] ImageValidatingPolicy: extractPayload() returns the attestation the referrers index lists last, not the newest",
    "updated": "2026-12-20",
@@ -3718,6 +3718,36 @@
    "title": "Image volumes bypass allowedrepos, allowedreposv2, disallowedrepos, disallowedtags and imagedigests",
    "updated": "2026-12-02",
    "url": "https://github.com/open-policy-agent/gatekeeper-library/issues/819"
+  },
+  {
+   "found_in": "kubernetes-supply-chain-admission",
+   "posted": "2026-11-22",
+   "project": "aquasecurity/trivy",
+   "role": "pull request",
+   "state": "open",
+   "title": "docs(vuln): note that exit code 0 also covers a scan with no OS detected",
+   "updated": "2026-12-20",
+   "url": "https://github.com/aquasecurity/trivy/pull/11705"
+  },
+  {
+   "found_in": null,
+   "posted": "2026-12-14",
+   "project": "kyverno/website",
+   "role": "review suggestion, applied by the author",
+   "state": "on a pull request that is open",
+   "title": "docs: mark MD5/SHA1 deprecated and replace insecureSkipVerify with CA config",
+   "updated": "2026-12-18",
+   "url": "https://github.com/kyverno/website/pull/2329#pullrequestreview-6332643793"
+  },
+  {
+   "found_in": null,
+   "posted": "2026-12-15",
+   "project": "kyverno/website",
+   "role": "review suggestion",
+   "state": "on a pull request that is open",
+   "title": "docs(security): match the v1.20 signing identity; pin provenance to kyverno/kyverno",
+   "updated": "2026-12-18",
+   "url": "https://github.com/kyverno/website/pull/2345#discussion_r4930971521"
   }
  ]
 }
