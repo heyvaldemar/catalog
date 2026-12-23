@@ -3683,9 +3683,9 @@
    "project": "kubernetes-sigs/kube-network-policies",
    "replies": 9,
    "role": "issue with a reproduction",
-   "state": "open",
+   "state": "closed: completed",
    "title": "A new pod's packets skip the queue until its IP is in podips-v4 (up to ~1 s after start), and connections opened then are labelled accepted",
-   "updated": "2026-12-22",
+   "updated": "2026-12-23",
    "url": "https://github.com/kubernetes-sigs/kube-network-policies/issues/452"
   },
   {
