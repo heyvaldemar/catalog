@@ -1985,12 +1985,12 @@
    }
   }
  },
- "measured_at": "2026-12-24 03:36 UTC",
+ "measured_at": "2026-12-24 03:49 UTC",
  "operations": {
   "ci_runs_failed": 1813,
-  "ci_runs_succeeded": 14819,
+  "ci_runs_succeeded": 14825,
   "commits": 2219,
-  "commits_by_owner": 1753,
+  "commits_by_owner": 1754,
   "dependency_updates": {
    "measured": 409,
    "median_minutes": 5.4,
@@ -3152,7 +3152,7 @@
     "Pinned-Dependencies": 7
    }
   },
-  "date": "2026-12-24T03:24:32Z",
+  "date": "2026-12-24T03:37:21Z",
   "lowest": 6.2,
   "lowest_repository": "netpol-first-instant",
   "median": 7.8,
@@ -3388,10 +3388,10 @@
   },
   {
    "found_in": "kubernetes-air-gapped-ai-agent",
-   "posted": "2026-09-11",
+   "posted": "2026-10-18",
    "project": "kyverno/kyverno",
    "role": "comment with a tested workaround",
-   "state": "closed",
+   "state": "on a pull request that is closed",
    "title": "feat: verify OCI image volume references by default",
    "updated": "2026-10-22",
    "url": "https://github.com/kyverno/kyverno/pull/17555#issuecomment-6245868388"
@@ -3589,17 +3589,17 @@
    "posted": "2026-11-02",
    "project": "gvisor/gvisor",
    "role": "test of the fix on the reproducer",
-   "state": "open",
+   "state": "on a pull request that is open",
    "title": "runsc: apply pod containers' swap limits to the sandbox cgroup",
    "updated": "2026-12-21",
    "url": "https://github.com/gvisor/gvisor/pull/16798#issuecomment-6580957555"
   },
   {
    "found_in": "kubernetes-ai-agent-sandbox",
-   "posted": "2026-11-02",
+   "posted": "2026-11-11",
    "project": "gvisor/gvisor",
    "role": "re-test of the revised fix on the reproducer",
-   "state": "open",
+   "state": "on a pull request that is open",
    "title": "runsc: apply pod containers' swap limits to the sandbox cgroup",
    "updated": "2026-12-21",
    "url": "https://github.com/gvisor/gvisor/pull/16798#issuecomment-6801968334"
@@ -3701,6 +3701,17 @@
    "found_in": "netpol-first-instant",
    "posted": "2026-11-22",
    "project": "kubernetes-sigs/kube-network-policies",
+   "related": {
+    "merged": "2026-12-23",
+    "released": {
+     "date": "2026-12-23",
+     "url": "https://github.com/kubernetes-sigs/kube-network-policies/releases/tag/v1.2.0",
+     "version": "1.2.0"
+    },
+    "state": "merged",
+    "title": "dataplane: sync pod IP sets from NRI before containers start",
+    "url": "https://github.com/kubernetes-sigs/kube-network-policies/pull/465"
+   },
    "replies": 9,
    "role": "issue with a reproduction",
    "state": "closed: completed",
@@ -3754,6 +3765,46 @@
    "title": "docs(security): match the v1.20 signing identity; pin provenance to kyverno/kyverno",
    "updated": "2026-12-18",
    "url": "https://github.com/kyverno/website/pull/2345#discussion_r4930971521"
+  },
+  {
+   "found_in": "netpol-first-instant",
+   "posted": "2026-12-23",
+   "project": "kubernetes-sigs/kube-network-policies",
+   "role": "comment, the fix measured again before it merged",
+   "state": "on a pull request that is merged",
+   "title": "dataplane: sync pod IP sets from NRI before containers start",
+   "updated": "2026-12-23",
+   "url": "https://github.com/kubernetes-sigs/kube-network-policies/pull/465#issuecomment-8002803094"
+  },
+  {
+   "found_in": "netpol-first-instant",
+   "posted": "2026-12-24",
+   "project": "kubernetes-sigs/kind",
+   "role": "comment with a measurement",
+   "state": "on a pull request that is merged",
+   "title": "kindnetd: bump kube-network-policies to v1.2.0",
+   "updated": "2026-12-24",
+   "url": "https://github.com/kubernetes-sigs/kind/pull/4341#issuecomment-8014738450"
+  },
+  {
+   "found_in": null,
+   "posted": "2026-12-23",
+   "project": "kyverno/website",
+   "role": "review suggestion",
+   "state": "on a pull request that is open",
+   "title": "docs: document extractPayload behavior for multiple Notary referrers",
+   "updated": "2026-12-23",
+   "url": "https://github.com/kyverno/website/pull/2311#pullrequestreview-6481313865"
+  },
+  {
+   "found_in": null,
+   "posted": "2026-12-24",
+   "project": "kyverno/website",
+   "role": "review suggestion",
+   "state": "on a pull request that is open",
+   "title": "docs(ivpol): document cosign attestor source with examples",
+   "updated": "2026-12-24",
+   "url": "https://github.com/kyverno/website/pull/2359#pullrequestreview-6489334257"
   }
  ]
 }
